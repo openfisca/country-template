@@ -62,3 +62,6 @@ max_supported_python = "3.11"
 addopts = "--exitfirst --showlocals --doctest-modules --disable-warnings --import-mode importlib"
 testpaths = [ "openfisca_country_template/tests" ]
 python_files = "**/*.py"
+
+[tool.uv.sources]
+openfisca-core = { git = "https://github.com/openfisca/openfisca-core.git", branch = "detect-editable" }
