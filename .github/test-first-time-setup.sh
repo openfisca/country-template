@@ -5,6 +5,7 @@ set -ev
 ORIGIN=$(pwd)
 
 function check_folder() {
+    uv pip list
     uv run make test
     if grep test-first-time-setup.sh .github/workflows/ci.yaml --line-number
     then
