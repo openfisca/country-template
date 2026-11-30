@@ -1,5 +1,11 @@
 # Changelog
 
+### 8.2.4 [#185](https://github.com/openfisca/country-template/pull/185) & [#186](https://github.com/openfisca/country-template/pull/186)
+
+* Technical improvement
+* Details:
+  - Remove explicit `--country-package openfisca_country_template` in Make tasks
+
 ### 8.2.3 [#187](https://github.com/openfisca/country-template/pull/187)
 
 * Technical improvement
