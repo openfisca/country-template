@@ -6,7 +6,7 @@ tag_count=`git tag | wc -l`
 if [[ $tag_count -eq 0 ]]
 then
   echo "No tags to compare revision."
-  exit 0
+  exit 1
 fi
 
 last_tagged_commit=`git describe --tags --abbrev=0 --first-parent`  # --first-parent ensures we don't follow tags not published in main through an unlikely intermediary merge commit
