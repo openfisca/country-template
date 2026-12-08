@@ -1057,7 +1057,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "openfisca-core", extras = ["web-api"], specifier = ">=44.1.0" }]
+requires-dist = [{ name = "openfisca-core", extras = ["web-api"], specifier = ">=46.1.1" }]
 
 [package.metadata.requires-dev]
 dev = [

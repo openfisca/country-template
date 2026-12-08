@@ -1,6 +1,6 @@
 # Changelog
 
-### 8.2.4 [#185](https://github.com/openfisca/country-template/pull/185) & [#186](https://github.com/openfisca/country-template/pull/186)
+### 8.2.4 [#191](https://github.com/openfisca/country-template/pull/191)
 
 * Technical improvement
 * Details:
