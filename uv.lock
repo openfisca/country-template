@@ -1041,7 +1041,7 @@ web-api = [
 
 [[package]]
 name = "openfisca-country-template"
-version = "8.2.3"
+version = "8.2.4"
 source = { editable = "." }
 dependencies = [
     { name = "openfisca-core", extra = ["web-api"] },
@@ -1057,7 +1057,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "openfisca-core", extras = ["web-api"], specifier = ">=44.1.0" }]
+requires-dist = [{ name = "openfisca-core", extras = ["web-api"], specifier = ">=46.1.1" }]
 
 [package.metadata.requires-dev]
 dev = [
