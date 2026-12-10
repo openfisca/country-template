@@ -1,5 +1,12 @@
 # Changelog
 
+### 8.2.5 [#181](https://github.com/openfisca/country-template/pull/181)
+
+* Technical improvement
+* Details:
+  - Check that uv.lock is up-to-date in pre-commit and CI.
+  - Update dependencies
+
 ### 8.2.4 [#191](https://github.com/openfisca/country-template/pull/191)
 
 * Technical improvement

@@ -25,6 +25,10 @@ jobs:
           version: latest
           enable-cache: true
 
+      # The following command does not hide updates in CI
+      # It fails if precommit actions update anything
+      - uses: pre-commit/action@v3.0.1
+
       - name: Test first time setup script
         run: |
           # Git requires a valid config even if it does not use it
@@ -45,7 +49,6 @@ jobs:
 
       - name: Test the Web API responds with a proper message
         run: curl --retry-connrefused --retry 10 --retry-delay 2 --fail --silent --show-error 'http://127.0.0.1:5000' | grep 'OpenFisca Web API'
-      - run: uv run --frozen pre-commit run --all-files
 
       - name: Check version number has been properly updated
         run: "${GITHUB_WORKSPACE}/.github/is-version-number-acceptable.sh"
