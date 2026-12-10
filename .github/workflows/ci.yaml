@@ -25,6 +25,8 @@ jobs:
           version: latest
           enable-cache: true
 
+      # Command does not hide updates in CI
+      # It fails if precommit actions update anything
       - uses: pre-commit/action@v3.0.1
 
       - name: Test first time setup script
@@ -41,6 +43,9 @@ jobs:
 
       - name: Start the web API
         run: make serve-local &
+
+      - name: Test the Web API responds
+        run: curl --retry-connrefused --retry 10 --retry-delay 2 --fail --silent --show-error 'http://127.0.0.1:5000/spec'
 
       - name: Test the Web API responds with a proper message
         run: curl --retry-connrefused --retry 10 --retry-delay 2 --fail --silent --show-error 'http://127.0.0.1:5000' | grep 'OpenFisca Web API'
