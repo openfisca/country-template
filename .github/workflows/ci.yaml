@@ -25,7 +25,7 @@ jobs:
           version: latest
           enable-cache: true
 
-      # Command does not hide updates in CI
+      # The following command does not hide updates in CI
       # It fails if precommit actions update anything
       - uses: pre-commit/action@v3.0.1
 
